@@ -9,7 +9,7 @@
 
 ## Hobbies
 
-- Competitive Marvel Rivals player (Peak GM 2, top 4%)
+- Competitive Marvel Rivals player (Peak GM 2, top 3%)
 - Comic book fan
 - Love listening to Vocaloid and J-pop
 <!--
