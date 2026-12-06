@@ -6,6 +6,7 @@
 ## Current Projects
 
 - Working on a crumbling floor puzzle game in python as my first project
+- Working on a team composition builder for Marvel Rivals
 
 ## Hobbies
 
